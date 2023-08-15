@@ -13,8 +13,7 @@
 
 
 
-***
-***
+************************************************************
 # CREATE DOCKER IMAGE: vecow/mtk-yocto-build-bsp:1.0
 * Create image via docker file
 >
@@ -60,8 +59,7 @@
 
 
 
-***
-***
+************************************************************
 # MTK aiot tools
 >
 	In /home/okd-build/.local/bin
